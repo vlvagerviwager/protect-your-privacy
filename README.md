@@ -127,6 +127,7 @@ Have I Been Trained? | [https://haveibeentrained.com/](https://haveibeentrained.
 Lantern | https://lanternite.org/ | "Find out where your images have been scraped." | 2026 | 
 Nightshade | [https://nightshade.cs.uchicago.edu/whatis.html](https://nightshade.cs.uchicago.edu/whatis.html) | "Nightshade works similarly as Glaze, but instead of a defense against style mimicry, it is designed as an offense tool to distort feature representations inside generative AI image models." | 2024
 Pangram | [https://www.pangram.com/](https://www.pangram.com/) | "Detect AI-generated content with 99.98% accuracy." | 2026
+pissoffAI | [https://pissoffai.com](https://pissoffai.com) | Keeps your own website out of AI training: blocks known AI crawlers, adds noai signals and image headers, and feeds rule-breaking scrapers a decoy. Free basic tier. | 2026
 
 ### Browser
 
