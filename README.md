@@ -113,6 +113,7 @@ The Markup | https://themarkup.org/ | "The Markup is an American nonprofit organ
 What | Where | Why | Year Added
 --- | --- | --- | ---
 Lumo | [https://lumo.proton.me/](https://lumo.proton.me/) | "Privacy-first AI assistant[..]" | 2025
+Off Grid AI Mobile | [https://github.com/off-grid-ai/OGAM](https://github.com/off-grid-ai/OGAM) | Free, open-source AI chat for iPhone and Android that runs models on the phone itself. No account, and chats stay on the device. | 2026
 
 
 ### Anti-AI defenses
