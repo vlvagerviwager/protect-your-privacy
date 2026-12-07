@@ -112,6 +112,7 @@ The Markup | https://themarkup.org/ | "The Markup is an American nonprofit organ
 
 What | Where | Why | Year Added
 --- | --- | --- | ---
+Knovum | [https://github.com/madebyzan/knovum](https://github.com/madebyzan/knovum) | Notes, recordings and PDFs are kept in local application data with no account and no vendor cloud. Search, transcription, speaker labelling and OCR run on the device after their models are downloaded, model keys are held in a separate local secrets store, and a cloud model only ever sees the context for the task you asked it to do. MIT licensed, auditable in full. | 2026
 Lumo | [https://lumo.proton.me/](https://lumo.proton.me/) | "Privacy-first AI assistant[..]" | 2025
 
 
