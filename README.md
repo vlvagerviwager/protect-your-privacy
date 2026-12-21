@@ -83,6 +83,7 @@ Decent Security | http://decentsecurity.com/ | Start somewhere. Start here. | 20
 The Not-Crazy Person’s Guide to Online Privacy | www.bloomberg.com/news/articles/2016-07-20/the-not-crazy-person-s-guide-to-online-privacy | | 2017
 Crypto Projects that Might not Suck | https://github.com/sweis/crypto-might-not-suck/blob/master/README.md | | 2017
 DeleteMe | https://www.abine.com/deleteme/landing.php | Opt out of most people search/public background check sites (@SwiftOnSecurity). | 2017
+f*ck data brokers | https://databrokers.dev/ | Free, open-source tool that generates and tracks data-broker deletion and opt-out requests locally. | 2026
 Beefing up Privacy | https://web.archive.org/web/20170809120204/https://hackernoon.com/beefing-up-privacy-7a749befea32 | Why and how I’ve become more concerned about my privacy. | 2020
 Mac user? Tips and tools to help you protect your data and communications. | https://ssd.eff.org/en/playlist/mac-user | | 2017
 Famed Hacker Kevin Mitnick Shows You How to Go Invisible Online | https://www.wired.com/2017/02/famed-hacker-kevin-mitnick-shows-go-invisible-online | | 2017
