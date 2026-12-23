@@ -145,6 +145,7 @@ CanvasBlocker | https://addons.mozilla.org/en-US/firefox/addon/canvasblocker/ | 
 HTTPS Everywhere | https://www.eff.org/https-everywhere | "HTTPS Everywhere is a Firefox, Chrome, and Opera extension that encrypts your communications with many major websites, making your browsing more secure." | 2017
 Privacy Badger | https://www.eff.org/privacybadger | Blocks spying ads and invisible trackers; open source, created by the EFF. Focuses on privacy instead of solely ad-blocking. | 2017
 uBlock Origin (**not** "uBlock") | https://github.com/gorhill/uBlock | Free and open source ad-blocker. | 2019
+Frame browser extension | https://github.com/frameprivacy/frame-extension | Open-source (MIT) Manifest V3 extension for Firefox, Chromium browsers, and Safari with WebRTC IP leak protection, tracking link cleanup, fingerprinting protection, and Global Privacy Control. Works without an account. | 2026
 
 ### Disinformation (A - Z)
 
