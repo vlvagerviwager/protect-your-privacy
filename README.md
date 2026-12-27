@@ -165,6 +165,7 @@ Lavabit | https://lavabit.com/ | Back up with a limited release as of January 20
 What | Where | Why | Year Added
 --- | --- | --- | ---
 PGP | http://philzimmermann.com/EN/findpgp/ | Pretty Good Privacy (PGP) is a data encryption and decryption computer program that provides cryptographic privacy and authentication for data communication. | 2017
+Zib | https://zibvault.org/ | Free, open-source (MIT) vault with no account that encrypts a letter and small files in the browser (AES-256-GCM); the encrypted record can be opened offline with a documented format, test vectors and an independent decryptor. | 2026
 
 ### IM / Messaging
 
